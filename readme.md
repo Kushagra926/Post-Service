@@ -1,6 +1,6 @@
 # Post Service 
 
-## 📌 Overview
+## Overview
 
 The **Post Service** is a RESTful backend application built using **Spring Boot** and **PostgreSQL**. It allows users to create, view, and manage posts with optional media attachments. The application follows **clean layered architecture**, implements **JWT-based authentication**, and enforces **role-based authorization**.
 
@@ -8,9 +8,9 @@ This project is designed as a **real-world backend service** and demonstrates be
 
 ---
 
-## 🎯 Features
+## Features
 
-### 🔐 Authentication & Authorization
+### Authentication & Authorization
 
 * User registration and login
 * Password encryption using BCrypt
@@ -18,7 +18,7 @@ This project is designed as a **real-world backend service** and demonstrates be
 * Role-based authorization (`USER`, `ADMIN`)
 * Secure endpoints using Spring Security
 
-### 📝 Post Management
+### Post Management
 
 * Create a post with optional media (image/video)
 * Fetch all posts (public)
@@ -27,18 +27,18 @@ This project is designed as a **real-world backend service** and demonstrates be
 * Ownership validation (users can delete only their own posts)
 * Admin privilege to delete any post
 
-### 🖼️ Media Handling
+### Media Handling
 
 * Upload media using multipart requests
 * Store files on local file system
 * Persist media file path in database
 
-### 📄 Pagination & Sorting
+### Pagination & Sorting
 
 * Fetch posts with pagination support
 * Sort posts by creation date
 
-### 🧱 Clean Architecture & Best Practices
+### Clean Architecture & Best Practices
 
 * Layered architecture (Controller → Service → Repository)
 * DTO-based request/response handling
@@ -47,7 +47,7 @@ This project is designed as a **real-world backend service** and demonstrates be
 
 ---
 
-## 🏗️ High-Level Architecture
+## High-Level Architecture
 
 ```
 Client (Frontend / Postman)
@@ -67,7 +67,7 @@ Local File System (Media Storage)
 
 ---
 
-## 🔐 JWT Authentication Flow
+## JWT Authentication Flow
 
 1. User logs in using credentials
 2. Server validates credentials
@@ -78,7 +78,7 @@ Local File System (Media Storage)
 
 ---
 
-## 🚀 How to Run the Project
+## How to Run the Project
 
 1. Clone the repository
 
@@ -98,7 +98,7 @@ mvn spring-boot:run
 
 ---
 
-## 🛠️ Tech Stack
+## Tech Stack
 
 * Java
 * Spring Boot
@@ -113,6 +113,6 @@ mvn spring-boot:run
 
 ---
 
-## ⭐ Conclusion
+## Conclusion
 
 This project demonstrates real-world backend development using Spring Boot, focusing on clean architecture, security, and scalability. It is well-suited for learning purposes as well as backend developer interviews.
