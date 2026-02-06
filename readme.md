@@ -2,7 +2,7 @@
 
 ## Overview
 
-The **Post Service** is a RESTful backend application built using **Spring Boot** and **PostgreSQL**. It allows users to create, view, and manage posts with optional media attachments. The application follows **clean layered architecture**, implements **JWT-based authentication**, and enforces **role-based authorization**.
+The **Post Service** is a RESTful backend application built using **Spring Boot** and **MongoDB**. It allows users to create, view, and manage posts with optional media attachments. The application follows **clean layered architecture**, implements **JWT-based authentication**, and enforces **role-based authorization**.
 
 This project is designed as a **real-world backend service** and demonstrates best practices such as DTO-based API design, global exception handling, pagination, and secure authentication.
 
@@ -60,7 +60,7 @@ Service Layer (Business Logic)
         ↓
 Repository Layer (JPA / Hibernate)
         ↓
-PostgreSQL Database
+MongoDB Database
         ↓
 Local File System (Media Storage)
 ```
@@ -86,7 +86,7 @@ Local File System (Media Storage)
 git clone https://github.com/Kushagra926/Post-Service.git
 ```
 
-2. Configure PostgreSQL database
+2. Configure MongoDB database
 3. Update `application.properties`
 4. Run the application
 
@@ -105,7 +105,7 @@ mvn spring-boot:run
 * Spring Security
 * JWT
 * Spring Data JPA
-* PostgreSQL
+* MongoDB
 * Maven
 * IntelliJ IDEA
 * Git & GitHub
@@ -115,4 +115,5 @@ mvn spring-boot:run
 
 ## Conclusion
 
-This project demonstrates real-world backend development using Spring Boot, focusing on clean architecture, security, and scalability. It is well-suited for learning purposes as well as backend developer interviews.
+This project demonstrates real-world backend development using Spring Boot, focusing on clean architecture, security, and scalability.
+
